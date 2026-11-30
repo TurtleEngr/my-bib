@@ -13024,6 +13024,16 @@ Edition: Sp.
 Tag: biblio
 ASIN: 8208756
 
+Id: matloob-01
+Type: article
+Media: link
+Title: Ford Pinto Fatal Flaw Exposed by Consumer Advocacy Reporting
+Author: Matloob, Hasnain
+Date: 2024-08-28
+Publisher: Factual America Podcast
+Link: https://www.factualamerica.com/journalistic-landmarks/ford-pinto-fatal-flaw-exposed-by-consumer-advocacy-reporting
+AltLink: https://tinyurl.com/4wdjpy6j+ https://web.archive.org/web/20250323164344/https://www.factualamerica.com/journalistic-landmarks/ford-pinto-fatal-flaw-exposed-by-consumer-advocacy-reporting
+
 Id: matson-01
 Type: article
 Media: link
