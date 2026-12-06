@@ -15180,6 +15180,17 @@ Title: O'Reilly Network -- Sending Apache httpd Logs to Syslog
 Tag: toolsw, syslog, link
 Link: http://www.oreillynet.com/pub/a/sysadmin/2006/10/12/httpd-syslog.html
 
+Id: o-sullivan-01
+Type: article
+Media: link
+Title: Intellectual Debt After Generative AI
+Subtitle: Who bears the cost when people and institutions stop cultivating real expertise?
+Author: O'Sullivan, James
+Date: 2026-12-03
+Tag: AI
+Link: https://www.noemamag.com/intellectual-debt-after-generative-ai/
+AltLink: https://web.archive.org/web/20261206221446/https://www.noemamag.com/intellectual-debt-after-generative-ai/
+
 Id: oaec-01
 Type: site
 Media: site
