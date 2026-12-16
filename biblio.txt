@@ -13587,6 +13587,16 @@ Title: Hacking: Fight Back: Beat Hackers At Their Own Game With A Hackerbasher S
 Tag: toolsw, other, link
 Link: http://www.microsoft.com/technet/technetmag/issues/2005/01/hackerbasher/default.aspx
 
+Id: microsoft-02
+Type: article
+Media: link
+Title: AI Safety Can’t Wait
+Subtitle: A framework for bold action to protect the public
+Author: Microsoft
+Date: 2026-12-01
+Link: https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf
+AltLink: https://tinyurl.com/4n2z2vre+ https://web.archive.org/web/20261216011650/https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf
+
 Id: microvision-01
 Type: article
 Media: link
