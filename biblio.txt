@@ -6046,6 +6046,26 @@ Title: The Public Bank Solution; WEB OF DEBT BLOG
 Tag: culture, link
 Link: http://ellenbrown.com/books/the-public-bank-solution/
 
+Id: elliott-01
+Type: book
+Media: Ebook
+Title: The Psychopathic Selection Hypothesis
+Subtitle: From Natural Selection to Symbolic Selection: Scale, Abstraction, and the Adaptive Pressures of Institutional Gameboards
+Author: Elliott, Greg
+Date: May 20, 2026
+Publisher: Independently published
+Link: https://www.amazon.com/dp/B0H2FNZQGR/
+
+Id: elliott-02
+Type: media
+Media: video
+Title: The Rules of the Game Keep Us Trapped with Greg Elliott
+Subtitle: TGS 231 
+Author: Elliott, Greg
+Date: Aug 26, 2026
+Publisher: The Great Simplification
+Link: https://www.youtube.com/watch?v=gVlfwKUssPg
+
 Id: elving-01
 Type: article
 Media: link

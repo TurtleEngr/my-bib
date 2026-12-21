@@ -528,6 +528,70 @@ interact that matters.
   and abide by the taboos and rituals of the cult, you get in big
   trouble.
 
+** Id: elliott-01
+- From Book Description:
+
+- The central argument is not that psychopathy “causes” civilization,
+  nor that all powerful individuals are psychopaths. Rather, the book
+  examines how large symbolic systems can progressively reward
+  strategic behaviors capable of maximizing local gain while
+  externalizing broader social, psychological, and ecological cost
+  elsewhere within the system. Over time, these dynamics can become
+  recursively embedded into institutions themselves, shaping corporate
+  structures, financial systems, digital platforms, debt
+  architectures, political incentives, and technological environments
+  that increasingly function as self-reinforcing symbolic
+  “gameboards.”
+
+- Within these environments, individuals may become trapped inside
+  systems they privately recognize as psychologically exhausting,
+  socially fragmenting, or ecologically destabilizing, yet remain
+  unable to exit without incurring disproportionate individual
+  risk. The result is the emergence of institutional “entrapment
+  games” that continuously reproduce the strategic logic required to
+  survive within them.
+
+** Id: elliott-02
+- From Video Description:
+  
+- Modern companies, markets, and institutions routinely behave in ways
+  that would be diagnosed as pathological in a person: emotional
+  detachment, strategic deception, grandiosity, and the treatment of
+  people, animals, and ecosystems as means to an end. Yet, most of the
+  individuals who make up these organizations don’t naturally hold
+  these traits and behaviors themselves. So, why does exploitation
+  keep winning at scale, even when most people are decent,
+  cooperative, and want the same basic things?
+
+- In this episode, Nate is joined by Greg Elliott, a systems theorist
+  and author of the Psychopathic Selection Hypothesis (PSH), to unpack
+  why our institutions themselves have become so psychopathic, and how
+  that affects the behavior of the average human. Drawing on
+  evolutionary game theory, anthropology, and the neuroscience of
+  psychopathy, Greg argues that cooperation is evolutionarily stable
+  in small tribal systems, but that modern systems where anonymity and
+  abstraction make exploitative, instrumental strategies more
+  profitable. He walks through how this dynamic produces what he calls
+  "entrapment games," in which pro-social people become behaviorally
+  locked into relationships, jobs, and systems where leaving costs
+  more than staying.  All of this builds toward the core of Greg’s
+  theory: winning, instrumental strategies get crystallized into the
+  operating logic of institutions themselves and reproduced by anyone
+  who plays the game, whether or not they are personally
+  psychopathic. While Greg doesn’t see any easy answers, he does offer
+  a set of possible leverage points: shortening feedback loops,
+  increasing transparency and accountability, and rebuilding smaller,
+  reciprocal communities.
+
+- If domination isn't an aberration but a predictable output of the
+  game board we've built, what does that mean for how we try to fix
+  it? Is it possible for an entire civilization to behave
+  psychopathically even when the vast majority of the individual
+  people inside it are empathetic and pro-social? And if the ultimate
+  goal is to steer toward a more pro-social system, is there a way to
+  ‘win the game’ and re-write the rules without also resorting to
+  psychopathic strategies and behaviors?
+
 ** Id: ensler-01
 - This is THE best direction for change that I've seen.
 + [[http://www.ted.com/talks/eve_ensler_embrace_your_inner_girl.html][TED: Eve Ensler: Embrace Your Inner Girl]] - video -
