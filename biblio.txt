@@ -8507,6 +8507,13 @@ ISBN: 9780745349817
 Link: https://www.plutobooks.com/9780745349817/pirate-care/
 AltLink: https://www.amazon.com/dp/0745349803
 
+Id: great-simplification-01
+Type: site
+Media: org
+Title: The Great Simplification
+Date: 2008-01-01
+Link: https://www.thegreatsimplification.com/
+
 Id: greektragedy-01
 Type: media
 Media: video
@@ -8766,6 +8773,16 @@ Author: Hackerspace.Gent
 Date: 2022-08-30
 Link: https://github.com/0x20/hackerspace-blueprint/releases/tag/2022-08-30
 AltLink: https://tinyurl.com/3kuwsxy3+ https://web.archive.org/web/20240821194501/https://moria.whyayh.com/rel/archive/book/manual/hackerspace-blueprint.pdf https://moria.whyayh.com/rel/archive/book/manual/hackerspace-blueprint.pdf
+
+Id: hagens-01
+Type: media
+Media: video
+Title: A Framework for Action
+Subtitle: Frankly 132
+Author: Hagens, Nate
+Date: 2026-03-20
+Publisher: The Great Simplification
+Link: https://www.youtube.com/watch?v=TH8aHQ3Y6Zk
 
 Id: haidt-01
 Type: media
